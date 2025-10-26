@@ -1,0 +1,65 @@
+{
+  "name": "smart-network-monitoring-dashboard",
+  "version": "2.0.0",
+  "description": "🌐 Enterprise-grade real-time network monitoring dashboard with advanced visual analytics, device management, and professional NOC interface",
+  "author": "Your Name <your.email@example.com>",
+  "license": "MIT",
+  "homepage": "https://github.com/yourusername/smart-network-monitoring-dashboard",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/smart-network-monitoring-dashboard.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/smart-network-monitoring-dashboard/issues"
+  },
+  "keywords": [
+    "network-monitoring",
+    "dashboard",
+    "real-time",
+    "react",
+    "typescript",
+    "noc",
+    "enterprise",
+    "monitoring",
+    "analytics"
+  ],
+  "private": false,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 3000",
+    "build": "tsc && vite build",
+    "build:prod": "tsc && vite build --mode production",
+    "preview": "vite preview",
+    "preview:prod": "vite preview --port 4173",
+    "lint": "eslint . --ext ts,tsx --report-unused-disable-directives --max-warnings 0",
+    "lint:fix": "eslint . --ext ts,tsx --fix",
+    "type-check": "tsc --noEmit",
+    "clean": "rm -rf dist node_modules/.vite",
+    "analyze": "npm run build && npx vite-bundle-analyzer dist/stats.html"
+  },
+  "dependencies": {
+    "clsx": "^2.0.0",
+    "lucide-react": "^0.292.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "recharts": "^2.8.0",
+    "tailwind-merge": "^2.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.9.1",
+    "@types/react": "^18.2.37",
+    "@types/react-dom": "^18.2.15",
+    "@typescript-eslint/eslint-plugin": "^6.10.0",
+    "@typescript-eslint/parser": "^6.10.0",
+    "@vitejs/plugin-react": "^4.1.0",
+    "autoprefixer": "^10.4.16",
+    "eslint": "^8.53.0",
+    "eslint-plugin-react-hooks": "^4.6.0",
+    "eslint-plugin-react-refresh": "^0.4.4",
+    "postcss": "^8.4.31",
+    "tailwindcss": "^3.3.5",
+    "terser": "^5.44.0",
+    "typescript": "^5.2.2",
+    "vite": "^4.5.0"
+  }
+}
